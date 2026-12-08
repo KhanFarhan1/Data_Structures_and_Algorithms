@@ -1,18 +1,17 @@
 class Solution {
-    public int maxArea(int[] height) {
-        int currWater;
-        int maxWater = Integer.MIN_VALUE;
-        int left = 0;
-        int right = height.length-1;
+    public int maxArea(int[] nums) {
+        int left = 0 ; int right = nums.length-1;
+        int ans = Integer.MIN_VALUE;
+        int currarea = 0;
         while(left<right){
-            currWater = Math.min(height[left] , height[right]) * (right - left);
-            maxWater = Math.max(currWater , maxWater);
-            if(height[left] < height[right]){
+            currarea = Math.min(nums[left] , nums[right]) * (right-left);
+            ans = Math.max(ans , currarea);
+            if(nums[left] < nums[right]){
                 left++;
             }else{
                 right--;
             }
         }
-        return maxWater;
+        return ans;
     }
 }
