@@ -107,6 +107,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0169-majority-element) |
+| [0200-number-of-islands](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0217-contains-duplicate) |
@@ -556,6 +557,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0074-search-a-2d-matrix](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -564,6 +566,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0200-number-of-islands) |
 ## Ternary Search
 |  |
 | ------- |
@@ -636,6 +639,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0129-sum-root-to-leaf-numbers](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -660,6 +664,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0226-invert-binary-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/KhanFarhan1/Data_Structures_and_Algorithms/tree/master/0653-two-sum-iv-input-is-a-bst) |
