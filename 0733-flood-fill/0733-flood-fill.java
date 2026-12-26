@@ -18,16 +18,15 @@ class Solution {
     public void bfs(int[][] image, Queue<co_ordinate> q ,int sr, int sc, int color , int target){
         while(!q.isEmpty()){
             co_ordinate c = q.remove();
-            if(image[c.row][c.col] != color){
-                image[c.row][c.col] = color;
                 for(int i = 0 ; i<4;i++){
                     int new_r = c.row + r[i];
                     int new_c = c.col + col[i];
                     if(isValid(image , new_r , new_c) && image[new_r][new_c] == target){
                         q.add(new co_ordinate(new_r , new_c));
+                        image[new_r][new_c]=color;
                     }
                 }
-            }
+        
         }
     }
     public int[][] floodFill(int[][] image, int sr, int sc, int color) {
@@ -37,6 +36,7 @@ class Solution {
         Queue<co_ordinate> q = new LinkedList<>();
         int target = image[sr][sc];
         q.add(new co_ordinate(sr , sc));
+        image[sr][sc] = color;
         bfs(image ,q, sr ,sc , color , target);
         return image;
     }
